@@ -15,11 +15,11 @@
 その中にMaintenanceTool.appがあるので起動してください．
 おそらくユーザ登録的な画面が出ると思いますがSkipで飛ばします．
 「コンポーネントの追加または削除」を選択し，「続き」を押します．
-![コンポーネントの追加](./howtouseimg/addcom.png)
+![コンポーネントの追加](./howtoinstallimg/addcom.png)
 
 追加可能なコンポーネントの一覧が表示されます．
 その中から「Qt5.5」の「clang 64-bit」を選択し，続きを押してください．
-![コンポーネントの選択](./howtouseimg/selectver.png)
+![コンポーネントの選択](./howtoinstallimg/selectver.png)
 
 あとは更新ボタンを押せば自動でやってくれるはずです．
 無事インストールが終われば環境構築終了です．
@@ -30,7 +30,7 @@
 このドキュメントの上部にある「Code」リンクでもOKです．
 ページ右上にある緑色の「Clone or download」ボタンを押し，zipをダウンロードしてください．
 (もちろん，あなたがgitを使えるのであればcloneでもOkです)
-![Clone or download](./howtouseimg/cloneorzip.png)
+![Clone or download](./howtoinstallimg/cloneorzip.png)
 
 ファイルを適当なところに移動し，解凍してください．
 無事プログラム(のソースコード)をダウンロードすることに成功しました!
@@ -40,18 +40,18 @@
 山程あるファイルの中から，「MotionViewer.pro」ファイルを探してダブルクリックしてください．
 もし無事にQtがインストールできているのであれば．「Qt Creator」というIDE(統合開発環境: Visual Studioのようなもの)が起動するはずです．
 幾つかある選択肢の中から，5.5系列のバージョンを選び，それ以外のバージョンのチェックを外してしまいましょう．
-![Configure](./howtouseimg/qtcre.png)
+![Configure](./howtoinstallimg/qtcre.png)
 右下の「Configure Project」を選択すると無事起動するはずです．
-![Qt](./howtouseimg/qtcre2.png)
+![Qt](./howtoinstallimg/qtcre2.png)
 
 ### 3.2. コンパイル
 左上にある「MotionViewer」と書かれたフォルダ名を右クリックしましょう．
 メニューの中にある「Rebuild」をクリックします．
 しばらく時間はかかりますが，無事コンパイルが通るはずです．
-![Rebuild](./howtouseimg/rebuild.png)
+![Rebuild](./howtoinstallimg/rebuild.png)
 
 ### 3.3. 起動
 画面左下にある緑色の三角印(「Run」ボタン)を押してください．
-![Run](./howtouseimg/run.png)
+![Run](./howtoinstallimg/run.png)
 プログラムが無事起動するはずです．
-![Application](./howtouseimg/app.png)
+![Application](./howtoinstallimg/app.png)
