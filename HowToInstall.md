@@ -53,5 +53,6 @@
 ### 3.3. 起動
 画面左下にある緑色の三角印(「Run」ボタン)を押してください．
 ![Run](./howtoinstallimg/run.png)
+
 プログラムが無事起動するはずです．
 ![Application](./howtoinstallimg/app.png)
