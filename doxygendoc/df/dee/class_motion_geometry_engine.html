@@ -63,7 +63,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'検索');
     <ul class="tablist">
       <li><a href="../../annotated.html"><span>クラス一覧</span></a></li>
       <li><a href="../../classes.html"><span>クラス索引</span></a></li>
-      <li><a href="../../hierarchy.html"><span>クラス階層</span></a></li>
+      <li><a href="../../inherits.html"><span>クラス階層</span></a></li>
       <li><a href="../../functions.html"><span>クラスメンバ</span></a></li>
     </ul>
   </div>
@@ -91,20 +91,35 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'検索');
 </div><!--header-->
 <div class="contents">
 
+<p>モーションを描画する諸々を保持するクラス  
+ <a href="../../df/dee/class_motion_geometry_engine.html#details">[詳解]</a></p>
+
 <p><code>#include &lt;<a class="el" href="../../de/d88/motiongeometryengine_8h_source.html">motiongeometryengine.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 公開メンバ関数</h2></td></tr>
 <tr class="memitem:abf0360e3ffe048500cb8c94e293df7db"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dee/class_motion_geometry_engine.html#abf0360e3ffe048500cb8c94e293df7db">MotionGeometryEngine</a> ()</td></tr>
+<tr class="memdesc:abf0360e3ffe048500cb8c94e293df7db"><td class="mdescLeft">&#160;</td><td class="mdescRight">コンストラクタ  <a href="#abf0360e3ffe048500cb8c94e293df7db">[詳解]</a><br /></td></tr>
 <tr class="separator:abf0360e3ffe048500cb8c94e293df7db"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abe0ed99ea41f5dda544a2bb4de3adcdc"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dee/class_motion_geometry_engine.html#abe0ed99ea41f5dda544a2bb4de3adcdc">~MotionGeometryEngine</a> ()</td></tr>
+<tr class="memdesc:abe0ed99ea41f5dda544a2bb4de3adcdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">デストラクタ  <a href="#abe0ed99ea41f5dda544a2bb4de3adcdc">[詳解]</a><br /></td></tr>
 <tr class="separator:abe0ed99ea41f5dda544a2bb4de3adcdc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aeaf0c1574d8bdf197e7dc323fba7ab8d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/dee/class_motion_geometry_engine.html#aeaf0c1574d8bdf197e7dc323fba7ab8d">drawMotionGeometry</a> (QOpenGLShaderProgram *program, const QMatrix4x4 &amp;vp_matrix, const <a class="el" href="../../de/dec/class_pose.html">Pose</a> *pose)</td></tr>
+<tr class="memdesc:aeaf0c1574d8bdf197e7dc323fba7ab8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">必要な情報をもとに，Poseを描画します  <a href="#aeaf0c1574d8bdf197e7dc323fba7ab8d">[詳解]</a><br /></td></tr>
 <tr class="separator:aeaf0c1574d8bdf197e7dc323fba7ab8d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
-<div class="textblock">
-<p> <a class="el" href="../../de/d88/motiongeometryengine_8h_source.html">motiongeometryengine.h</a> の <a class="el" href="../../de/d88/motiongeometryengine_8h_source.html#l00013">13</a> 行目に定義があります。</p>
+<div class="textblock"><p>モーションを描画する諸々を保持するクラス </p>
+<p>モーションを描画するのに必要となる，</p>
+<ul>
+<li><a class="el" href="../../dc/dde/class_box_geometry_engine.html" title="箱を描画するクラス ">BoxGeometryEngine</a> </li>
+<li><a class="el" href="../../d4/d4c/class_draw_configure.html" title="描画に関する設定 ">DrawConfigure</a> </li>
+<li>テクスチャ</li>
+</ul>
+<p>を内部的に保持しています． また，それらを活用することにより，ポーズを描画することが可能です．</p>
+<p>ポーズの描画のために，このクラスは多少複雑な処理を行っていますので，内容について詳細に書いておきます． まず，このクラスはDrawConfigureを参照します． それにより，ポーズの描画にあたって必要となる，関節の接続情報を取得します． 次に，関節の接続の数(ボーンの数)だけBoxGeometryEngineを作成します． 最後に，各ボーンに対応するように長さや位置を設定してBoxを描画することで，スティックピクチャを描画します． </p>
+
+<p> <a class="el" href="../../de/d88/motiongeometryengine_8h_source.html">motiongeometryengine.h</a> の <a class="el" href="../../de/d88/motiongeometryengine_8h_source.html#l00031">31</a> 行目に定義があります。</p>
 </div><h2 class="groupheader">構築子と解体子</h2>
 <a class="anchor" id="abf0360e3ffe048500cb8c94e293df7db"></a>
 <div class="memitem">
@@ -118,6 +133,8 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'検索');
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>コンストラクタ </p>
 
 <p> <a class="el" href="../../d4/df2/motiongeometryengine_8cpp_source.html">motiongeometryengine.cpp</a> の <a class="el" href="../../d4/df2/motiongeometryengine_8cpp_source.html#l00012">12</a> 行目に定義があります。</p>
 
@@ -143,6 +160,8 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'検索');
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>デストラクタ </p>
 
 <p> <a class="el" href="../../d4/df2/motiongeometryengine_8cpp_source.html">motiongeometryengine.cpp</a> の <a class="el" href="../../d4/df2/motiongeometryengine_8cpp_source.html#l00019">19</a> 行目に定義があります。</p>
 
@@ -178,6 +197,16 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'検索');
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>必要な情報をもとに，Poseを描画します </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">program</td><td>シェーダプログラム </td></tr>
+    <tr><td class="paramname">vp_matrix</td><td>view行列とprojection行列をかけたもの </td></tr>
+    <tr><td class="paramname">pose</td><td>描画するPose </td></tr>
+  </table>
+  </dd>
+</dl>
 
 <p> <a class="el" href="../../d4/df2/motiongeometryengine_8cpp_source.html">motiongeometryengine.cpp</a> の <a class="el" href="../../d4/df2/motiongeometryengine_8cpp_source.html#l00040">40</a> 行目に定義があります。</p>
 

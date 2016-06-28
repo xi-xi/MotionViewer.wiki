@@ -63,7 +63,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'検索');
     <ul class="tablist">
       <li><a href="../../annotated.html"><span>クラス一覧</span></a></li>
       <li><a href="../../classes.html"><span>クラス索引</span></a></li>
-      <li><a href="../../hierarchy.html"><span>クラス階層</span></a></li>
+      <li><a href="../../inherits.html"><span>クラス階層</span></a></li>
       <li><a href="../../functions.html"><span>クラスメンバ</span></a></li>
     </ul>
   </div>
@@ -91,24 +91,26 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'検索');
 </div><!--header-->
 <div class="contents">
 
+<p>各種ファイルからMotionクラスを構築する手法を提供します  
+ <a href="../../df/d1b/class_motion_builder.html#details">[詳解]</a></p>
+
 <p><code>#include &lt;<a class="el" href="../../d4/d94/motionbuilder_8h_source.html">motionbuilder.h</a>&gt;</code></p>
 <div class="dynheader">
 MotionBuilder の継承関係図</div>
 <div class="dyncontent">
- <div class="center">
-  <img src="../../df/d1b/class_motion_builder.png" usemap="#MotionBuilder_map" alt=""/>
-  <map id="MotionBuilder_map" name="MotionBuilder_map">
-</map>
- </div></div>
+<div class="center"><img src="../../dc/dec/class_motion_builder__inherit__graph.png" border="0" usemap="#_motion_builder_inherit__map" alt="Inheritance graph"/></div>
+<center><span class="legend">[<a href="../../graph_legend.html">凡例</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
 静的公開メンバ関数</h2></td></tr>
 <tr class="memitem:af05d1328a0bb34e84ceffbfe077343ea"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d4/d9a/class_motion.html">Motion</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/d1b/class_motion_builder.html#af05d1328a0bb34e84ceffbfe077343ea">open</a> (const QString &amp;filename, QObject *parent=0)</td></tr>
+<tr class="memdesc:af05d1328a0bb34e84ceffbfe077343ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">ファイルからMotionクラスを構築します  <a href="#af05d1328a0bb34e84ceffbfe077343ea">[詳解]</a><br /></td></tr>
 <tr class="separator:af05d1328a0bb34e84ceffbfe077343ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
-<div class="textblock">
-<p> <a class="el" href="../../d4/d94/motionbuilder_8h_source.html">motionbuilder.h</a> の <a class="el" href="../../d4/d94/motionbuilder_8h_source.html#l00011">11</a> 行目に定義があります。</p>
+<div class="textblock"><p>各種ファイルからMotionクラスを構築する手法を提供します </p>
+
+<p> <a class="el" href="../../d4/d94/motionbuilder_8h_source.html">motionbuilder.h</a> の <a class="el" href="../../d4/d94/motionbuilder_8h_source.html#l00014">14</a> 行目に定義があります。</p>
 </div><h2 class="groupheader">関数詳解</h2>
 <a class="anchor" id="af05d1328a0bb34e84ceffbfe077343ea"></a>
 <div class="memitem">
@@ -141,6 +143,18 @@ MotionBuilder の継承関係図</div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>ファイルからMotionクラスを構築します </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">filename</td><td>ファイル名 </td></tr>
+    <tr><td class="paramname">parent</td><td>Motionインスタンスの親 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>Motionインスタンス</dd></dl>
+<p>ファイルがどのような形式であるかは拡張子によって判断されます． 拡張子によって自動的に判断され，内部的に関数を使い分けています． もし対応していないファイル形式が渡された場合にはnullptrを返します．</p>
+<dl class="section see"><dt>参照</dt><dd><a class="el" href="../../d4/d9a/class_motion.html" title="モーションを表すクラス ">Motion</a> </dd></dl>
 
 <p> <a class="el" href="../../d2/db4/motionbuilder_8cpp_source.html">motionbuilder.cpp</a> の <a class="el" href="../../d2/db4/motionbuilder_8cpp_source.html#l00014">14</a> 行目に定義があります。</p>
 

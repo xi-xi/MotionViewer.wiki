@@ -63,7 +63,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'検索');
     <ul class="tablist">
       <li><a href="../../annotated.html"><span>クラス一覧</span></a></li>
       <li><a href="../../classes.html"><span>クラス索引</span></a></li>
-      <li><a href="../../hierarchy.html"><span>クラス階層</span></a></li>
+      <li><a href="../../inherits.html"><span>クラス階層</span></a></li>
       <li><a href="../../functions.html"><span>クラスメンバ</span></a></li>
     </ul>
   </div>
@@ -93,42 +93,51 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'検索');
 </div><!--header-->
 <div class="contents">
 
+<p>描画に関する設定  
+ <a href="../../d4/d4c/class_draw_configure.html#details">[詳解]</a></p>
+
 <p><code>#include &lt;<a class="el" href="../../d1/db6/drawconfigure_8h_source.html">drawconfigure.h</a>&gt;</code></p>
 <div class="dynheader">
 DrawConfigure の継承関係図</div>
 <div class="dyncontent">
- <div class="center">
-  <img src="../../d4/d4c/class_draw_configure.png" usemap="#DrawConfigure_map" alt=""/>
-  <map id="DrawConfigure_map" name="DrawConfigure_map">
-</map>
- </div></div>
+<div class="center"><img src="../../d2/d79/class_draw_configure__inherit__graph.png" border="0" usemap="#_draw_configure_inherit__map" alt="Inheritance graph"/></div>
+<center><span class="legend">[<a href="../../graph_legend.html">凡例</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 公開メンバ関数</h2></td></tr>
 <tr class="memitem:a92c2f688a24cbd520b798597e2929065"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d4c/class_draw_configure.html#a92c2f688a24cbd520b798597e2929065">DrawConfigure</a> (QObject *parent=0)</td></tr>
+<tr class="memdesc:a92c2f688a24cbd520b798597e2929065"><td class="mdescLeft">&#160;</td><td class="mdescRight">コンストラクタ  <a href="#a92c2f688a24cbd520b798597e2929065">[詳解]</a><br /></td></tr>
 <tr class="separator:a92c2f688a24cbd520b798597e2929065"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aeed9344245c1c55912d3c6ab8005887f"><td class="memItemLeft" align="right" valign="top">const QList&lt; QPair&lt; QString, QString &gt; &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d4c/class_draw_configure.html#aeed9344245c1c55912d3c6ab8005887f">getConnectJoints</a> ()</td></tr>
+<tr class="memdesc:aeed9344245c1c55912d3c6ab8005887f"><td class="mdescLeft">&#160;</td><td class="mdescRight">接続すると設定されている関節のペアを返す  <a href="#aeed9344245c1c55912d3c6ab8005887f">[詳解]</a><br /></td></tr>
 <tr class="separator:aeed9344245c1c55912d3c6ab8005887f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a71e433ca401f33cdde8a4b16639e0f69"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d4c/class_draw_configure.html#a71e433ca401f33cdde8a4b16639e0f69">addConnectJoint</a> (QString a, QString b)</td></tr>
+<tr class="memdesc:a71e433ca401f33cdde8a4b16639e0f69"><td class="mdescLeft">&#160;</td><td class="mdescRight">接続する関節を増やします  <a href="#a71e433ca401f33cdde8a4b16639e0f69">[詳解]</a><br /></td></tr>
 <tr class="separator:a71e433ca401f33cdde8a4b16639e0f69"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
 静的公開メンバ関数</h2></td></tr>
 <tr class="memitem:aa300f081de0df89fe1078791f0569a9b"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d4/d4c/class_draw_configure.html">DrawConfigure</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d4c/class_draw_configure.html#aa300f081de0df89fe1078791f0569a9b">fromJsonFile</a> (const QString &amp;filename, QObject *parent=0)</td></tr>
+<tr class="memdesc:aa300f081de0df89fe1078791f0569a9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">json形式のファイルから設定を読みだします  <a href="#aa300f081de0df89fe1078791f0569a9b">[詳解]</a><br /></td></tr>
 <tr class="separator:aa300f081de0df89fe1078791f0569a9b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a70704d377129974b3f77f9c40b1d6fcc"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d4/d4c/class_draw_configure.html">DrawConfigure</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d4c/class_draw_configure.html#a70704d377129974b3f77f9c40b1d6fcc">fromJsonString</a> (const QString &amp;text, QObject *parent=0)</td></tr>
+<tr class="memdesc:a70704d377129974b3f77f9c40b1d6fcc"><td class="mdescLeft">&#160;</td><td class="mdescRight">json形式文字列からファイル設定を作ります  <a href="#a70704d377129974b3f77f9c40b1d6fcc">[詳解]</a><br /></td></tr>
 <tr class="separator:a70704d377129974b3f77f9c40b1d6fcc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a466561182733062c9ad31bd65bfc4221"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d4/d4c/class_draw_configure.html">DrawConfigure</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d4c/class_draw_configure.html#a466561182733062c9ad31bd65bfc4221">defaultConfigure</a> (QObject *parent=0)</td></tr>
+<tr class="memdesc:a466561182733062c9ad31bd65bfc4221"><td class="mdescLeft">&#160;</td><td class="mdescRight">デフォルトの描画設定を返します  <a href="#a466561182733062c9ad31bd65bfc4221">[詳解]</a><br /></td></tr>
 <tr class="separator:a466561182733062c9ad31bd65bfc4221"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-attribs"></a>
 公開変数類</h2></td></tr>
 <tr class="memitem:af4edd1b840287b25feb9aa2df815183c"><td class="memItemLeft" align="right" valign="top">QVector3D&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d4c/class_draw_configure.html#af4edd1b840287b25feb9aa2df815183c">box_size</a></td></tr>
+<tr class="memdesc:af4edd1b840287b25feb9aa2df815183c"><td class="mdescLeft">&#160;</td><td class="mdescRight">描画に用いる箱のサイズ  <a href="#af4edd1b840287b25feb9aa2df815183c">[詳解]</a><br /></td></tr>
 <tr class="separator:af4edd1b840287b25feb9aa2df815183c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
-<div class="textblock">
-<p> <a class="el" href="../../d1/db6/drawconfigure_8h_source.html">drawconfigure.h</a> の <a class="el" href="../../d1/db6/drawconfigure_8h_source.html#l00010">10</a> 行目に定義があります。</p>
+<div class="textblock"><p>描画に関する設定 </p>
+<p>どの関節とどの関節を繋いで描画するのかをといった設定を保持します． 一応Jsonファイルもサポートしています． </p>
+
+<p> <a class="el" href="../../d1/db6/drawconfigure_8h_source.html">drawconfigure.h</a> の <a class="el" href="../../d1/db6/drawconfigure_8h_source.html#l00016">16</a> 行目に定義があります。</p>
 </div><h2 class="groupheader">構築子と解体子</h2>
 <a class="anchor" id="a92c2f688a24cbd520b798597e2929065"></a>
 <div class="memitem">
@@ -151,6 +160,14 @@ DrawConfigure の継承関係図</div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>コンストラクタ </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">parent</td><td>親 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 <p> <a class="el" href="../../d1/dc1/drawconfigure_8cpp_source.html">drawconfigure.cpp</a> の <a class="el" href="../../d1/dc1/drawconfigure_8cpp_source.html#l00133">133</a> 行目に定義があります。</p>
 
@@ -181,6 +198,16 @@ DrawConfigure の継承関係図</div>
       </table>
 </div><div class="memdoc">
 
+<p>接続する関節を増やします </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>関節 </td></tr>
+    <tr><td class="paramname">b</td><td>関節</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>２つの関節名を引数として，それらを接続します． </p>
+
 <p> <a class="el" href="../../d1/dc1/drawconfigure_8cpp_source.html">drawconfigure.cpp</a> の <a class="el" href="../../d1/dc1/drawconfigure_8cpp_source.html#l00142">142</a> 行目に定義があります。</p>
 
 </div>
@@ -206,6 +233,15 @@ DrawConfigure の継承関係図</div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>デフォルトの描画設定を返します </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">parent</td><td>親になるもの </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>描画設定 </dd></dl>
 
 <p> <a class="el" href="../../d1/dc1/drawconfigure_8cpp_source.html">drawconfigure.cpp</a> の <a class="el" href="../../d1/dc1/drawconfigure_8cpp_source.html#l00038">38</a> 行目に定義があります。</p>
 
@@ -243,6 +279,16 @@ DrawConfigure の継承関係図</div>
 </table>
 </div><div class="memdoc">
 
+<p>json形式のファイルから設定を読みだします </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">filename</td><td>ファイルパス </td></tr>
+    <tr><td class="paramname">parent</td><td>オブジェクトの親となるもの </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>描画設定 </dd></dl>
+
 <p> <a class="el" href="../../d1/dc1/drawconfigure_8cpp_source.html">drawconfigure.cpp</a> の <a class="el" href="../../d1/dc1/drawconfigure_8cpp_source.html#l00008">8</a> 行目に定義があります。</p>
 
 </div>
@@ -279,6 +325,16 @@ DrawConfigure の継承関係図</div>
 </table>
 </div><div class="memdoc">
 
+<p>json形式文字列からファイル設定を作ります </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>文字列 </td></tr>
+    <tr><td class="paramname">parent</td><td>設定オブジェクトの親となるもの </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>描画設定 </dd></dl>
+
 <p> <a class="el" href="../../d1/dc1/drawconfigure_8cpp_source.html">drawconfigure.cpp</a> の <a class="el" href="../../d1/dc1/drawconfigure_8cpp_source.html#l00017">17</a> 行目に定義があります。</p>
 
 </div>
@@ -296,6 +352,10 @@ DrawConfigure の継承関係図</div>
       </table>
 </div><div class="memdoc">
 
+<p>接続すると設定されている関節のペアを返す </p>
+<dl class="section return"><dt>戻り値</dt><dd>接続する関節ペア</dd></dl>
+<p>関節は関節名で識別されます． そのため，戻り値の型はQPair&lt;QString, QString&gt;です． </p>
+
 <p> <a class="el" href="../../d1/dc1/drawconfigure_8cpp_source.html">drawconfigure.cpp</a> の <a class="el" href="../../d1/dc1/drawconfigure_8cpp_source.html#l00138">138</a> 行目に定義があります。</p>
 
 </div>
@@ -311,7 +371,9 @@ DrawConfigure の継承関係図</div>
       </table>
 </div><div class="memdoc">
 
-<p> <a class="el" href="../../d1/db6/drawconfigure_8h_source.html">drawconfigure.h</a> の <a class="el" href="../../d1/db6/drawconfigure_8h_source.html#l00020">20</a> 行目に定義があります。</p>
+<p>描画に用いる箱のサイズ </p>
+
+<p> <a class="el" href="../../d1/db6/drawconfigure_8h_source.html">drawconfigure.h</a> の <a class="el" href="../../d1/db6/drawconfigure_8h_source.html#l00070">70</a> 行目に定義があります。</p>
 
 </div>
 </div>

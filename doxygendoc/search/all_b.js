@@ -9,6 +9,5 @@ var searchData=
   ['playstopbuttonclicked',['playstopButtonClicked',['../d9/dc6/class_main_window.html#ad4c854c967a9a700a8bc634c34fad362',1,'MainWindow']]],
   ['pose',['Pose',['../de/dec/class_pose.html',1,'Pose'],['../de/dec/class_pose.html#a3d9a0653f3f0b5af441e3741e87c74e9',1,'Pose::Pose()']]],
   ['pose_2ecpp',['pose.cpp',['../d3/d89/pose_8cpp.html',1,'']]],
-  ['pose_2eh',['pose.h',['../d7/def/pose_8h.html',1,'']]],
-  ['position',['position',['../d1/d3e/struct_vertex_data.html#aa95ed753a0e53362d2f60e8f219633e9',1,'VertexData']]]
+  ['pose_2eh',['pose.h',['../d7/def/pose_8h.html',1,'']]]
 ];

@@ -63,7 +63,7 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'検索');
     <ul class="tablist">
       <li><a href="../../annotated.html"><span>クラス一覧</span></a></li>
       <li><a href="../../classes.html"><span>クラス索引</span></a></li>
-      <li><a href="../../hierarchy.html"><span>クラス階層</span></a></li>
+      <li><a href="../../inherits.html"><span>クラス階層</span></a></li>
       <li><a href="../../functions.html"><span>クラスメンバ</span></a></li>
     </ul>
   </div>
@@ -91,28 +91,32 @@ var searchBox = new SearchBox("searchBox", "../../search",false,'検索');
 </div><!--header-->
 <div class="contents">
 
+<p>平面を描画するクラス  
+ <a href="../../d6/de1/class_plane_geometry_engine.html#details">[詳解]</a></p>
+
 <p><code>#include &lt;<a class="el" href="../../d8/d2a/planegeometryengine_8h_source.html">planegeometryengine.h</a>&gt;</code></p>
 <div class="dynheader">
 PlaneGeometryEngine の継承関係図</div>
 <div class="dyncontent">
- <div class="center">
-  <img src="../../d6/de1/class_plane_geometry_engine.png" usemap="#PlaneGeometryEngine_map" alt=""/>
-  <map id="PlaneGeometryEngine_map" name="PlaneGeometryEngine_map">
-</map>
- </div></div>
+<div class="center"><img src="../../d7/dc7/class_plane_geometry_engine__inherit__graph.png" border="0" usemap="#_plane_geometry_engine_inherit__map" alt="Inheritance graph"/></div>
+<center><span class="legend">[<a href="../../graph_legend.html">凡例</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 公開メンバ関数</h2></td></tr>
 <tr class="memitem:a9fd852f65fc09b567660887ec1c19ee0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/de1/class_plane_geometry_engine.html#a9fd852f65fc09b567660887ec1c19ee0">PlaneGeometryEngine</a> (float scale=1.0)</td></tr>
+<tr class="memdesc:a9fd852f65fc09b567660887ec1c19ee0"><td class="mdescLeft">&#160;</td><td class="mdescRight">コンストラクタ  <a href="#a9fd852f65fc09b567660887ec1c19ee0">[詳解]</a><br /></td></tr>
 <tr class="separator:a9fd852f65fc09b567660887ec1c19ee0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae71900757a1bbd1c1dcada8bf5dacba3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/de1/class_plane_geometry_engine.html#ae71900757a1bbd1c1dcada8bf5dacba3">~PlaneGeometryEngine</a> ()</td></tr>
+<tr class="memdesc:ae71900757a1bbd1c1dcada8bf5dacba3"><td class="mdescLeft">&#160;</td><td class="mdescRight">デストラクタ  <a href="#ae71900757a1bbd1c1dcada8bf5dacba3">[詳解]</a><br /></td></tr>
 <tr class="separator:ae71900757a1bbd1c1dcada8bf5dacba3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a88e7c8227855a58a0e24b56ac07e625a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/de1/class_plane_geometry_engine.html#a88e7c8227855a58a0e24b56ac07e625a">draw</a> (QOpenGLShaderProgram *program, const QMatrix4x4 &amp;vp_matrix)</td></tr>
+<tr class="memdesc:a88e7c8227855a58a0e24b56ac07e625a"><td class="mdescLeft">&#160;</td><td class="mdescRight">描画します  <a href="#a88e7c8227855a58a0e24b56ac07e625a">[詳解]</a><br /></td></tr>
 <tr class="separator:a88e7c8227855a58a0e24b56ac07e625a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
-<div class="textblock">
-<p> <a class="el" href="../../d8/d2a/planegeometryengine_8h_source.html">planegeometryengine.h</a> の <a class="el" href="../../d8/d2a/planegeometryengine_8h_source.html#l00010">10</a> 行目に定義があります。</p>
+<div class="textblock"><p>平面を描画するクラス </p>
+
+<p> <a class="el" href="../../d8/d2a/planegeometryengine_8h_source.html">planegeometryengine.h</a> の <a class="el" href="../../d8/d2a/planegeometryengine_8h_source.html#l00013">13</a> 行目に定義があります。</p>
 </div><h2 class="groupheader">構築子と解体子</h2>
 <a class="anchor" id="a9fd852f65fc09b567660887ec1c19ee0"></a>
 <div class="memitem">
@@ -127,6 +131,15 @@ PlaneGeometryEngine の継承関係図</div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>コンストラクタ </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">scale</td><td>平面の大きさを表すパラメータ</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>ここで指定できるパラメータであるscaleは，平面の大きさを表します． 実際には，scale / 500 の大きさに描画されます． </p>
 
 <p> <a class="el" href="../../dd/d75/planegeometryengine_8cpp_source.html">planegeometryengine.cpp</a> の <a class="el" href="../../dd/d75/planegeometryengine_8cpp_source.html#l00014">14</a> 行目に定義があります。</p>
 
@@ -144,6 +157,8 @@ PlaneGeometryEngine の継承関係図</div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>デストラクタ </p>
 
 <p> <a class="el" href="../../dd/d75/planegeometryengine_8cpp_source.html">planegeometryengine.cpp</a> の <a class="el" href="../../dd/d75/planegeometryengine_8cpp_source.html#l00026">26</a> 行目に定義があります。</p>
 
@@ -173,6 +188,15 @@ PlaneGeometryEngine の継承関係図</div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>描画します </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">program</td><td>シェーダプログラム </td></tr>
+    <tr><td class="paramname">vp_matrix</td><td>view行列とprojection行列をかけたもの </td></tr>
+  </table>
+  </dd>
+</dl>
 
 <p> <a class="el" href="../../dd/d75/planegeometryengine_8cpp_source.html">planegeometryengine.cpp</a> の <a class="el" href="../../dd/d75/planegeometryengine_8cpp_source.html#l00058">58</a> 行目に定義があります。</p>
 
