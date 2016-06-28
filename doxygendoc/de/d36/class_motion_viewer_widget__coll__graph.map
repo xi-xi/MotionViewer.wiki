@@ -1,6 +1,0 @@
-<map id="MotionViewerWidget" name="MotionViewerWidget">
-<area shape="rect" id="node4" href="$d6/de1/class_plane_geometry_engine.html" title="PlaneGeometryEngine" alt="" coords="202,179,358,204"/>
-<area shape="rect" id="node5" href="$df/dee/class_motion_geometry_engine.html" title="MotionGeometryEngine" alt="" coords="382,179,543,204"/>
-<area shape="rect" id="node6" href="$d4/d4c/class_draw_configure.html" title="描画に関する設定 " alt="" coords="430,80,540,105"/>
-<area shape="rect" id="node8" href="$d4/d9a/class_motion.html" title="モーションを表すクラス " alt="" coords="559,129,620,155"/>
-</map>
